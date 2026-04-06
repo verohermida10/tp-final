@@ -1,0 +1,48 @@
+html{
+    background-color: black;
+    color: white;
+}
+body{
+    font-family: Arial;
+    margin: 0;
+    background-color: black;
+    color: white;
+}
+header{
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+    nav a{
+        color: white;
+        margin: 10px;
+        text-decoration: none;
+    }
+}
+main{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+inframe{
+    margin-top: 20px;
+    border-radius: 10px;
+}
+footer{
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+}
+td 
+    text-align: center;
+      width: 120px;
+    border-radius: 8px;
+main{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+
